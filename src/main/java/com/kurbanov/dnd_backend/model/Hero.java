@@ -20,10 +20,6 @@ public class Hero {
     @JoinColumn(name = "user_id")
     private User user;
 
-    @ElementCollection
-    @CollectionTable(name = "hero_notes", joinColumns = @JoinColumn(name = "hero_id"))
-    private List<Note> notes = new ArrayList<>();
-
     private int posX;
     private int posY;
     private String name;
@@ -209,13 +205,6 @@ public class Hero {
     }
     public void setPosY(int posY) {
         this.posY = posY;
-    }
-
-    public void setNotes(List<Note> notes) {
-        this.notes = notes;
-    }
-    public List<Note> getNotes() {
-        return notes;
     }
 
     public int getInitiative() {
