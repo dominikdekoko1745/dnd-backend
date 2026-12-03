@@ -15,12 +15,16 @@ public class HeroController {
     public HeroController(HeroService heroService) {
         this.heroService = heroService;
     }
-    @GetMapping("/user/{userId}")
+    @GetMapping("/users/{userId}")
     public List<Hero> getAllHeroes(@PathVariable Long userId) {
         return heroService.getHeroesByUserId(userId);
     }
     @PostMapping
     public Hero createHero(@RequestBody Hero hero) {
         return heroService.makeHero(hero);
+    }
+    @DeleteMapping("/{id}")
+    public void deleteHero(@PathVariable Long id) {
+        heroService.delete(id);
     }
 }
