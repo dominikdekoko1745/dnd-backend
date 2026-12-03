@@ -42,7 +42,12 @@ logBtn.addEventListener("click", function () {
     singBtn.remove();
 });
 
-
+const updateStatus = (status, token) => {
+    if (status) {
+        localStorage.setItem("token",token)
+        window.location = "lobby.html"
+    }
+}
 
 
 async function logIn (){
@@ -64,7 +69,12 @@ async function logIn (){
                 throw new Error("Ошибка бэкенда")
             }
 
-            const users = await response.json()
+
+            const data = await response.json()
+
+            localStorage.setItem("token", data.token)
+            const token = localStorage.getItem("token")
+
 
             if (inp1.value !== "" && inp2.value !== "" && inp1.value === users.login && inp2.value === users.password) {
                 window.location.href = "lobby.html"
@@ -89,7 +99,8 @@ async function logIn (){
 }
 
 // кнопка проверки входа 
-final.addEventListener("click", async function () {
+final.addEventListener("click", async function (event) {
+    event.preventDefault()
     await logIn()
 
 

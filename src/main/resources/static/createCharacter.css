@@ -1218,6 +1218,7 @@ main {
             overflow-wrap: break-word;
     word-break: break-word;     
 }
+
 #boxList {
     width: 100%;
     border-style: groove;
@@ -1253,6 +1254,63 @@ body {
 .SANDA_BTN {
     width: 30px;
     height: 30px;
+}
+.firstNote_BTN {
+    width: 30px;
+    height: 30px;
+}
+.secondNote_BTN {
+    width: 30px;
+    height: 30px;
+}
+.thirdNote_BTN {
+    width: 30px;
+    height: 30px;
+}
+.fourNote_BTN {
+    width: 30px;
+    height: 30px;
+}
+.fiveNote_BTN {
+    width: 30px;
+    height: 30px;
+}
+.sexNote_BTN {
+    width: 30px;
+    height: 30px;
+}
+.equipment_BTN {
+    width: 30px;
+    height: 30px;
+}
+.worldvieANDqualities_BTN {
+    width: 30px;
+    height: 30px;
+}
+.appearance_BTN {
+    width: 30px;
+    height: 30px;
+}
+.worldvieANDqualities-BOX{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.equipment-BOX{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.equipment-BOX{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow-wrap: break-word;
+    word-break: break-word;
 }
 
 
@@ -1423,6 +1481,56 @@ body {
     display: flex;
     overflow-wrap: break-word;
     word-break: break-word;  
+    align-items: center;
+    gap: 10px;
+}
+
+.AliceAndOrg-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    align-items: center;
+    gap: 10px;
+}
+.firstNote-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    align-items: center;
+    gap: 10px;
+}
+.secondNote-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    align-items: center;
+    gap: 10px;
+}
+.thirdNote-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    align-items: center;
+    gap: 10px;
+}
+.fourNote-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    align-items: center;
+    gap: 10px;
+}
+.fiveNote-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    align-items: center;
+    gap: 10px;
+}
+.sixNote-BOX {
+    display: flex;
+    overflow-wrap: break-word;
+    word-break: break-word;
     align-items: center;
     gap: 10px;
 }
@@ -1921,6 +2029,7 @@ body {
 
 footer {
     display: flex;
+    flex-direction: column;
 }
 
 #FooterLeftSide {
@@ -1985,3 +2094,147 @@ footer {
     justify-content: center;
     align-items: center;
 }
+
+
+#appearance_name {
+    font-size: 23px;
+}
+
+#appearance_INP-BTN button {
+    width: 65px;
+    height: 40px;
+}
+
+#appearance_INP-BTN input{
+    width: 240px;
+    height: 45px;
+    font-size: 15px;
+}
+#appearance_note {
+    width: 100%;
+    min-height: 400px;
+    background-image: url(kletka.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:local;
+    border-style: groove;
+    border-right: 0;
+    border-left: 0;
+    border-bottom: 0;
+}
+#appearanceNote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: groove;
+    border-width: 10px;
+    width: 330px;
+    min-height: 300px;
+}
+
+
+
+
+
+#worldvieANDqualities_name {
+    font-size: 23px;
+}
+
+#worldvieANDqualities_INP-BTN button {
+    width: 65px;
+    height: 40px;
+}
+
+#worldvieANDqualities_INP-BTN input{
+    width: 260px;
+    height: 45px;
+    font-size: 15px;
+}
+#worldvieANDqualities_note {
+    width: 100%;
+    min-height: 400px;
+    background-image: url(kletka.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:local;
+    border-style: groove;
+    border-right: 0;
+    border-left: 0;
+    border-bottom: 0;
+}
+#worldvieANDqualitiesNote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: groove;
+    border-width: 10px;
+    width: 345px;
+    min-height: 300px;
+}
+
+
+
+
+
+
+
+#equipment_name {
+    font-size: 23px;
+}
+
+#equipment_INP-BTN button {
+    width: 55px;
+    height: 40px;
+}
+
+#equipment_INP-BTN input{
+    width: 620px;
+    height: 45px;
+    font-size: 15px;
+}
+#equipment_note {
+    width: 100%;
+    min-height: 400px;
+    background-image: url(kletka.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:local;
+    border-style: groove;
+    border-right: 0;
+    border-left: 0;
+    border-bottom: 0;
+}
+#equipmentNote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: groove;
+    border-width: 10px;
+    width: 690px;
+    min-height: 300px;
+}
+
+
+
+.shbox {
+    display: flex;
+}
+
+.buttonPLACE {
+    min-width: 90px;
+}
+
+.CiclesB {
+    background-color: white;
+}
+
+.CiclesB.blackCircle {
+    background-color: black;
+}
+
+
+
+

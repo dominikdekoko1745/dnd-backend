@@ -12,32 +12,32 @@
     <header>
         <div id="namePlace">
             <div id="firstFloor">
-                <input type="text" placeholder="" id="characterName"></input>
-                <p id="characterNameHH">Имя персонажа</p>
+                <input type="text" placeholder="" id="characterName">
+                <p id="characternameHH">Имя</p>
             </div>
             <div id="secondFloor">
                 <div>
-                    <input type="text" placeholder="" id="characterStory"></input>
+                    <input type="text" placeholder="" id="characterStory">
                     <p id="characterStoryHH">Предыстория</p>
                 </div>
                 <div>
-                    <input type="text" placeholder="" id="characterClass"></input>
+                    <input type="text" placeholder="" id="characterClass">
                     <p id="characterClassHH">Класс</p>
                 </div>
             </div>
             <div id="thirdFloor">
                 <div>
-                    <input type="text" placeholder="" id="characterRace"></input>
+                    <input type="text" placeholder="" id="characterRace">
                     <p id="characterRaceHH">Вид</p>
                 </div>
                 <div>
-                    <input type="text" placeholder="" id="characterSecondClass"></input>
+                    <input type="text" placeholder="" id="characterSecondClass">
                     <p id="characterSecondClassHH">Подкласс</p>
                 </div>
             </div>
         </div>
         <div id="lvlPlace">
-            <input type="text" id="characterLVL" maxlength="20" value="1" autocomplete="off" min="1" placeholder="">
+            <input type="text" id="characterLVL" maxlength="3" value="1" autocomplete="off" min="1" placeholder="">
             <p id="characterLVLHH">Уровень</p>
         </div>
         <div id="hitPlace"></div>
@@ -52,7 +52,7 @@
                     <div id="ProficiencyBonus">
                         <h2>Бонус владения</h2>
                         <div id="InProficiencyBonus">
-                            <input type="text" value="+2">
+                            <input type="text" value="+2"  id="ProficiencyBonusInp">
                         </div>
                     </div>
 
@@ -63,14 +63,14 @@
 
                             <div id="StrengthCircleMain">
                                 <div id="StrengthCircle">
-                                    <h2>+0</h2>
+                                    <h2 id="StrengthH2">+0</h2>
                                 </div>
                                 <p>Модификатор</p>
                             </div>
 
                             <div id="StrengthSquerMain">
                                 <div id="StrengthSquer">
-                                    <input type="text" maxlength="2" value="10">
+                                    <input type="text" id="StrengthValueInp" maxlength="2" value="10">
                                 </div>
                                 <p>Значение</p>
                             </div>
@@ -91,19 +91,19 @@
 
 
                     <div id="characterStatDexterity">
-                        <h2>Ловкость</h2>
+                        <h2 >Ловкость</h2>
                         <div id="DexterityInputs">
 
                             <div id="DexterityCircleMain">
                                 <div id="DexterityCircle">
-                                    <h2>+0</h2>
+                                    <h2 id="DexterityH2">+0</h2>
                                 </div>
                                 <p>Модификатор</p>
                             </div>
 
                             <div id="DexteritySquerMain">
                                 <div id="DexteritySquer">
-                                    <input type="text" maxlength="2" value="10">
+                                    <input id="DexterityValueInp" type="text" maxlength="2" value="10">
                                 </div>
                                 <p>Значение</p>
                             </div>
@@ -367,19 +367,19 @@
             <div id="characterInitiative">
                 <div id="initiative">
                     <p>Инициатива</p>
-                    <input type="text" value="+0">
+                    <input type="text" value="+0" id="initiativeINP">
                 </div>
                 <div id="speed">
                     <p>Скорость</p>
-                    <input type="text">
+                    <input type="text" id="speedINP">
                 </div>
                 <div id="perception">
                     <p>П. восприятие</p>
-                    <input type="text" value="10">
+                    <input type="text" value="10" id="perceptionINP">
                 </div>
                 <div id="state">
                     <p>Состояние</p>
-                    <input type="text">
+                    <input type="text" id="stateINP">
                 </div>
             </div>
 
@@ -635,7 +635,7 @@
                     <p id="characteristicNAME">Характеристика</p>
                     <div class="firstFL">
                         <div class="value">
-
+                            <input type="text" id="firstFLINP">
                         </div>
                         <div>
                             <p>Заклинательный мод.</p>
@@ -644,7 +644,7 @@
 
                     <div class="secondFL">
                         <div class="value">
-
+                            <input type="text" id="secondFLINP">
                         </div>
                         <div>
                             <p>Сложность спасброска</p>
@@ -653,7 +653,7 @@
 
                     <div class="thirdFL">
                         <div class="value">
-
+                            <input type="text" id="thirdFLINP">
                         </div>
                         <div>
                             <p>Бонус атаки заклинанием</p>
@@ -671,7 +671,7 @@
 
                     <div id="load-capacityPlace" >
                         <p>Грузоподъемность</p>
-                        <input type="text" id="load-capacityINP">
+                        <input type="text" id="load_capacityINP">
                     </div>
 
                     <div id="jumpVPlace">
@@ -693,40 +693,31 @@
                             <div class="columns">
                                 <p>1-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn1">+</button>
+                                    <button id="minusBtn1">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE1">
+
                                 </div>
                             </div>
                             <div class="columns">
                                 <p>2-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn2">+</button>
+                                    <button id="minusBtn2">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE2">
+
                                 </div>
                             </div>
                             <div class="columns">
                                 <p>3-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn3">+</button>
+                                    <button id="minusBtn3">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE3">
+
                                 </div>
                             </div>
                         </div>
@@ -735,40 +726,31 @@
                             <div class="columns">
                                 <p>4-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn4">+</button>
+                                    <button id="minusBtn4">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE4">
+
                                 </div>
                             </div>
                             <div class="columns">
                                 <p>5-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn5">+</button>
+                                    <button id="minusBtn5">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE5">
+
                                 </div>
                             </div>
                             <div class="columns">
                                 <p>6-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn6">+</button>
+                                    <button id="minusBtn6">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE6">
+
                                 </div>
                             </div>
 
@@ -778,40 +760,31 @@
                             <div class="columns">
                                 <p>7-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn7">+</button>
+                                    <button id="minusBtn7">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE7">
+
                                 </div>
                             </div>
                             <div class="columns">
                                 <p>8-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn8">+</button>
+                                    <button id="minusBtn8">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE8">
+
                                 </div>
                             </div>
                             <div class="columns">
                                 <p>9-й</p>
                                 <div class="plusANDminus">
-                                    <button>+</button>
-                                    <button>-</button>
+                                    <button id="plusBtn9">+</button>
+                                    <button id="minusBtn9">-</button>
                                 </div>
-                                <div class="buttonPLACE">
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
-                                    <button></button>
+                                <div class="buttonPLACE" id="buttonPLACE9">
+
                                 </div>
                             </div>
                         </div>
@@ -836,7 +809,47 @@
 <!--            </div>-->
         </div>
         <div id="FooterRightSide">
+            <div class="shbox">
+            <div id="appearanceNote">
+                <div id="appearance_name">
+                    <p>Внешность</p>
+                </div>
+                <div id="appearance_INP-BTN">
+                    <input type="text" id="appearanceINPUT" placeholder="Сюда:">
+                    <button id="appearance_BTN">Готов</button>
+                </div>
+                <div id="appearance_note">
 
+                </div>
+            </div>
+
+
+            <div id="worldvieANDqualitiesNote">
+                <div id="worldvieANDqualities_name">
+                    <p>Предыстория и личные качества</p>
+                </div>
+                <div id="worldvieANDqualities_INP-BTN">
+                    <input type="text" id="worldvieANDqualities_input" placeholder="Сюда:">
+                    <button id="worldvieANDqualities_BTN">Готов</button>
+                </div>
+                <div id="worldvieANDqualities_note">
+
+                </div>
+            </div>
+            </div>
+
+            <div id="equipmentNote">
+                <div id="equipment_name">
+                    <p>Снаряжение</p>
+                </div>
+                <div id="equipment_INP-BTN">
+                    <input type="text" id="equipment_input" placeholder="Сюда:">
+                    <button id="equipment_BTN">Готов</button>
+                </div>
+                <div id="equipment_note">
+
+                </div>
+            </div>
         </div>
     </footer>
 

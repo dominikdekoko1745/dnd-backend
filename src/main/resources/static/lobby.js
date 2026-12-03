@@ -105,6 +105,11 @@ let roomNameCreate = document.getElementById("inputName")
 
 let GMnick = document.getElementById("GMnickname")
 
+let exitBtn = document.getElementById("exitBtn")
+
+let createBtnAlt = document.getElementById("createBtnAlt")
+
+
 // кнопка смена фона
 darkBtn.addEventListener("click", function() {
     all.classList.toggle("newBG")
@@ -256,4 +261,16 @@ join.addEventListener("click", function(){
         joinibb.appendChild(errora)   
     }
 
+})
+
+
+
+createBtnAlt.addEventListener("click", function () {
+    window.location = "createCharacter.html"
+})
+
+
+exitBtn.addEventListener("click", function (){
+    window.location = "login.html"
+    localStorage.removeItem("token")
 })
