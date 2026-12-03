@@ -10,7 +10,7 @@ import com.kurbanov.dnd_backend.service.DiceService;
 
 @Controller
 public class DiceController {
-    private DiceService diceService;
+    private final DiceService diceService;
 
     public DiceController(DiceService diceService) {this.diceService = diceService;}
 
