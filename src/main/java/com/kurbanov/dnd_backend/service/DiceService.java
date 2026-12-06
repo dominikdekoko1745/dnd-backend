@@ -16,7 +16,7 @@ public class DiceService {
         result.setSenderName(request.getSenderName());
         int sum = 0;
         if (request.getSides() > 100 || request.getSides() < 2) {
-            throw new RuntimeException("");
+            throw new RuntimeException("Введено неправильное количество граней кубика");
         }
         else if (request.getCount() > 100 || request.getCount() <= 0) {
             throw new RuntimeException("Введено неправильное количество кубиков");
@@ -31,10 +31,11 @@ public class DiceService {
             result.setRolls(rolls);
             String opForModifier = "+";
             if (request.getModifier() < 0) {
-                opForModifier = "" + request.getModifier();
+                opForModifier = "";
             }
             result.setFormula(request.getCount() + "d" + request.getSides() + opForModifier + request.getModifier());
             return result;
         }
     }
 }
+

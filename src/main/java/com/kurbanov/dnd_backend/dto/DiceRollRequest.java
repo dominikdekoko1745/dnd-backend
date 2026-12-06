@@ -27,15 +27,12 @@ public class DiceRollRequest {
     public int getSides() {
         return sides;
     }
-
     public void setSides(int sides) {
         this.sides = sides;
     }
-
     public int getModifier() {
         return modifier;
     }
-
     public void setModifier(int modifier) {
         this.modifier = modifier;
     }

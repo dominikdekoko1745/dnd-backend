@@ -4,7 +4,7 @@ import java.util.List;
 
 public class DiceRollResult {
     private String senderName;
-    private String formula;
+    private String formula; //2d6+2
     private List<Integer> rolls;
     private int total;
 
