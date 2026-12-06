@@ -1,0 +1,1070 @@
+body {
+    background-image: url("57cd738d4f1b849940e821ede7d8ceb8.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 98vw;
+    height: 98vh;
+}
+
+
+.lvlPlace {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+}
+.lvlPlace input {
+    width: 40px;
+    border: 0;
+    font-size: 30px;
+    margin-bottom: 0;
+    background-color: rgb(216 213 213 / 0);
+    margin-left: 10px;
+}
+.lvlPlace h2 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.compass {
+    position: absolute;
+    right: 1%;
+    bottom: 1%;
+    width: 130px;
+
+}
+.map {
+    min-width: 1000px;
+    min-height: 700px;
+    position: relative;
+    background-image: url("da0a58a8ac87d982705a9f184071c057.jpg");
+    background-attachment: unset;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#player1 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(255 0 0);
+    position: absolute;
+    left: 200px;
+    top: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#player2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(26 255 2);
+    position: absolute;
+    left:130px;
+    top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#player3{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: rgb(225 243 2);
+        position: absolute;
+        left: 200px;
+        top: 200px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+
+#player4 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(0 74 255);
+    position: absolute;
+    left: 150px;
+    top: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Tabs {
+    position: absolute;
+    left: 1%;
+    top: 30%;
+    z-index: 0;
+}
+
+#firstTab {
+    border-style: solid;
+    border-radius: 0 200% 200% 0;
+
+}
+.firstTabImg {
+    width: 50px;
+
+}
+
+#firstTabMain {
+    display: flex;
+    align-items: center;
+    margin-left: 0 ;
+    transform: translateX(-170px);
+    transition: 1s;
+}
+
+#firstTabMenu {
+    background-color: #d8d5d5;
+    border-style: solid;
+    min-width: 150px;
+    margin-left: 0 ;
+    opacity: 0;
+    visibility: hidden;
+    border-width: 5px;
+    transition:  1s;
+}
+
+#firstTabMain.active {
+    transform: translateX(0);
+}
+#firstTabMenu.active {
+    visibility: visible;
+    opacity: initial;
+}
+
+.firstTabMenuFirstPPlace {
+    border-style: solid;
+    min-width: 150px;
+    background-color: #d8d5d5;
+    border-width: 4px;
+    z-index: 999;
+    min-height: 400px;
+    max-height: 500px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: absolute;
+    left: 7%;
+    top: 10%;
+    visibility: hidden;
+
+}
+.firstTabMenuFirstPPlace.active {
+    visibility: visible;
+}
+.namesPlace {
+    border-style: solid;
+}
+#characterStatPlace {
+    border-style: solid;
+}
+#firstTabMenuFirstPPlaceName, #firstTabMenuFirstPPlaceBackground,#firstTabMenuFirstPPlaceClass,#firstTabMenuFirstPPlaceView,#firstTabMenuFirstPPlaceSubclass {
+    text-decoration: underline;
+    margin-bottom: 0;
+}
+
+.firstTabMenuFirstPPlace p {
+    margin-top: 0;
+    margin-left: 5px;
+}
+
+
+#characterStatCharisma {
+    display: flex;
+    flex-direction: column;
+    border-style: groove;
+    width: 180px;
+    height: 410px;
+    justify-content: center;
+    align-items: center;
+}
+#characterStatCharisma h2{
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+#CharismaSavethrowBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#CharismaSavethrow input {
+    width: 20px;
+    height: 20px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0px;
+}
+#CharismaSavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-width: 2px;
+    border-style: groove;
+    width: 180px;
+}
+#CharismaInputs {
+    display: flex;
+    align-items: center;
+}
+
+#CharismaCircleMain p {
+    font-size: 10px;
+}
+#CharismaSquerMain p {
+    font-size: 10px;
+}
+#CharismaSquer input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border-width: 2px;
+}
+
+#CharismaSavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#CharismaSavethrow input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#CharismaPerformance {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#CharismaPerformance input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#CharismaIntimidation {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#CharismaIntimidation  input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#CharismaDeception {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+
+}
+#CharismaDeception input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0;
+    border-right: 0;
+}
+
+#CharismaBelief {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#CharismaBelief input{
+    width: 20px;
+    height: 20px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+}
+
+#CharismaSavethrowBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#CharismaPerformanceBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#CharismaIntimidationBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#CharismaDeceptionBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#CharismaBeliefBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#CharismaCircleMain p {
+    font-size: 10px;
+}
+#CharismaCircleMain p {
+    font-size: 10px;
+}
+#CharismaCircleMain input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border-width: 2px;
+}
+
+#CharismaCircle {
+    display: flex;
+    border-style: groove;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+
+
+
+#characterStatStrength {
+    display: flex;
+    flex-direction: column;
+    border-style: groove;
+    width: 180px;
+    height: 220px;
+    justify-content: center;
+    align-items: center;
+}
+#characterStatStrength h2{
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+#StrengthInputs{
+    display: flex;
+    align-items: center;
+
+}
+#StrengthSavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-width: 2px;
+    border-style: groove;
+    width: 180px;
+}
+#StrengthAthletics {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#StrengthAthletics input{
+    width: 20px;
+    height: 20px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+}
+#StrengthCircle {
+    display: flex;
+    border-style: groove;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+#StrengthSquer input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+}
+#StrengthCircleMain p {
+    font-size: 10px;
+}
+#StrengthSquerMain {
+    font-size: 10px;
+}
+#StrengthSavethrowBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#StrengthSavethrow input {
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0;
+    border-right: 0;
+}
+#StrengthAthleticsBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+
+
+#ProficiencyBonus {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 180px;
+    height: 100px;
+    border-style: groove;
+}
+#ProficiencyBonus h2{
+    font-size: 20px;
+    text-decoration: underline;
+    margin: 0;
+}
+#InProficiencyBonus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-style: groove;
+    width: 50px;
+    height: 50px;
+    margin: 0;
+    border-radius: 0 0px 10px 10px;
+}
+#StrengthSquerMain input{
+    border-radius: 10px;
+    border-width: 1px;
+}
+#InProficiencyBonus input {
+    width: 40px;
+    border: 0;
+    font-size: 30px;
+}
+
+
+
+
+#DexterityInputs{
+    display: flex;
+    align-items: center;
+
+}
+
+#DexterityCircle {
+    display: flex;
+    border-style: groove;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+#DexteritySquer input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+}
+#DexterityCircleMain p {
+    font-size: 10px;
+}
+#DexteritySquerMain {
+    font-size: 10px;
+}
+
+#characterStatDexterity {
+    display: flex;
+    flex-direction: column;
+    border-style: groove;
+    width: 180px;
+    height: 330px;
+    justify-content: center;
+    align-items: center;
+}
+#characterStatDexterity h2{
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+#DexteritySavethrowBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#DexteritySavethrow input {
+    width: 20px;
+    height: 20px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0px;
+}
+#DexteritySavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-width: 2px;
+    border-style: groove;
+    width: 180px;
+}
+
+#DexterityAcrobatic {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#DexterityAcrobatic input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+#DexterityAthleticsBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+
+}
+#DexteritySquerMain input{
+    border-radius: 10px;
+    border-width: 1px;
+}
+
+
+#DexteritySleight_of_hand {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#DexteritySleight_of_hand input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+#DexteritySleight_of_handBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+
+#characterStatPhysique {
+    display: flex;
+    flex-direction: column;
+    border-style: groove;
+    width: 180px;
+    height: 155px;
+    justify-content: center;
+    align-items: center;
+}
+#characterStatPhysique h2{
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+#PhysiqueCircle {
+    display: flex;
+    border-style: groove;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+#PhysiqueSavethrowBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#PhysiqueSavethrow input {
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+#PhysiqueSavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-width: 2px;
+    border-style: groove;
+    width: 180px;
+}
+#PhysiqueInputs {
+    display: flex;
+    align-items: center;
+}
+
+#PhysiqueCircleMain p {
+    font-size: 10px;
+}
+#PhysiqueSquerMain p {
+    font-size: 10px;
+}
+#PhysiqueSquer input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border-width: 2px;
+}
+
+
+#IntelligenceCircle {
+    display: flex;
+    border-style: groove;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+#characterStatIntelligence {
+    display: flex;
+    flex-direction: column;
+    border-style: groove;
+    width: 180px;
+    height: 430px;
+    justify-content: center;
+    align-items: center;
+}
+#characterStatIntelligence h2{
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+#IntelligenceSavethrowBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#IntelligenceSavethrow input {
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+#IntelligenceSavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-width: 2px;
+    border-style: groove;
+    width: 180px;
+}
+#IntelligenceInputs {
+    display: flex;
+    align-items: center;
+}
+
+#IntelligenceCircleMain p {
+    font-size: 10px;
+}
+#IntelligenceSquerMain p {
+    font-size: 10px;
+}
+#IntelligenceSquer input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border-width: 2px;
+}
+
+
+#IntelligencePerception {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#IntelligencePerception input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#IntelligenceStory {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#IntelligenceStory input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+
+#DexteritySecrecy {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#DexteritySecrecy input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+
+#IntelligenceMagic {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#IntelligenceMagic input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#IntelligenceNature {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#IntelligenceNature input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#IntelligenceReligion {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#IntelligenceReligion input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+#IntelligencePerceptionBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#IntelligenceStoryBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#IntelligenceMagicBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#IntelligenceNatureBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#IntelligenceReligionBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#DexteritySecrecyBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+
+
+#characterStatWisdom {
+    display: flex;
+    flex-direction: column;
+    border-style: groove;
+    width: 180px;
+    height: 480px;
+    justify-content: center;
+    align-items: center;
+}
+#characterStatWisdom h2{
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+}
+#WisdomSavethrowBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#WisdomSavethrow input {
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+#WisdomSavethrow {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-width: 2px;
+    border-style: groove;
+    width: 180px;
+}
+#WisdomInputs {
+    display: flex;
+    align-items: center;
+}
+
+#WisdomCircleMain p {
+    font-size: 10px;
+}
+#WisdomSquerMain p {
+    font-size: 10px;
+}
+#WisdomSquer input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border-width: 2px;
+}
+
+#WisdomPerception {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#WisdomPerception input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#WisdomSurvival {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#WisdomSurvival input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#WisdomMedicine {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#WisdomMedicine input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#WisdomInsight {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+
+}
+#WisdomInsight input{
+    width: 20px;
+    height: 20px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+}
+
+#WisdomAnimal_care {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    width: 180px;
+}
+#WisdomAnimal_care input{
+    width: 20px;
+    height: 20px;
+    border-top: 0;
+    border-left: 0px;
+    border-right: 0;
+}
+
+#WisdomSavethrowBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#WisdomPerceptionBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#WisdomSurvivalBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#WisdomInsightBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#WisdomMedicineBtn{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+#WisdomAnimal_careBtn {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+#WisdomCircleMain p {
+    font-size: 10px;
+}
+#WisdomCircleMainp {
+    font-size: 10px;
+}
+#WisdomCircleMain input{
+    height: 25px;
+    width: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border-width: 2px;
+}
+
+#WisdomCircle {
+    display: flex;
+    border-style: groove;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map</title>
+    <link rel="stylesheet" href="map.css">
+</head>
+<body>
+    <header>
+        <div class="Tabs">
+            <div id="firstTabMain">
+            <div id="firstTabMenu">
+                <p id="firstTabMenuFirstP">---------</p>
+                <p id="firstTabMenuSecondP">---------</p>
+                <p id="firstTabMenuThirdP">---------</p>
+            </div>
+            <div id="firstTab">
+                <img class="firstTabImg" src="icons8-human-96.png"  alt="" draggable="false">
+            </div>
+            </div>
+        </div>
+
+        <div class="firstTabMenuFirstPPlace">
+            <div class="namesPlace">
+            <p id="firstTabMenuFirstPPlaceName">testName</p>
+            <p>Имя</p>
+            <p id="firstTabMenuFirstPPlaceBackground">testBackground</p>
+            <p>Предыстория</p>
+            <p id="firstTabMenuFirstPPlaceClass">testClass</p>
+            <p>Класс</p>
+            <p id="firstTabMenuFirstPPlaceView">testView</p>
+            <p>Вид</p>
+            <p id="firstTabMenuFirstPPlaceSubclass">testSubclass</p>
+            <p>Подкласс</p>
+                </div>
+            <div id="characterStatPlace">
+                <div class="lvlPlace">
+                    <input type="text" value="1" id="LVLplace">
+                    <h2>Уровень</h2>
+                </div>
+                <div id="first">
+                    <div id="ProficiencyBonus">
+                        <h2>Бонус владения</h2>
+                        <div id="InProficiencyBonus">
+                            <input type="text" value="+2"  id="ProficiencyBonusInp">
+                        </div>
+                    </div>
+
+                    <div id="characterStatStrength">
+                        <h2>Сила</h2>
+
+                        <div id="StrengthInputs">
+
+                            <div id="StrengthCircleMain">
+                                <div id="StrengthCircle">
+                                    <h2 id="StrengthH2">+0</h2>
+                                </div>
+                                <p>Модификатор</p>
+                            </div>
+
+                            <div id="StrengthSquerMain">
+                                <div id="StrengthSquer">
+                                    <input type="text" id="StrengthValueInp" maxlength="2" value="10">
+                                </div>
+                                <p>Значение</p>
+                            </div>
+                        </div>
+
+                        <div id="StrengthSavethrow">
+                            <button id="StrengthSavethrowBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Спасбросок</p>
+                        </div>
+                        <div id="StrengthAthletics">
+                            <button id="StrengthAthleticsBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Атлетика</p>
+                        </div>
+                    </div>
+
+
+
+                    <div id="characterStatDexterity">
+                        <h2 >Ловкость</h2>
+                        <div id="DexterityInputs">
+
+                            <div id="DexterityCircleMain">
+                                <div id="DexterityCircle">
+                                    <h2 id="DexterityH2">+0</h2>
+                                </div>
+                                <p>Модификатор</p>
+                            </div>
+
+                            <div id="DexteritySquerMain">
+                                <div id="DexteritySquer">
+                                    <input id="DexterityValueInp" type="text" maxlength="2" value="10">
+                                </div>
+                                <p>Значение</p>
+                            </div>
+                        </div>
+                        <div id="DexteritySavethrow">
+                            <button id="DexteritySavethrowBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Спасбросок</p>
+                        </div>
+
+                        <div id="DexterityAcrobatic">
+                            <button id="DexterityAthleticsBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Акробатика</p>
+                        </div>
+
+                        <div id="DexteritySleight_of_hand">
+                            <button id="DexteritySleight_of_handBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Ловкость рук</p>
+                        </div>
+
+                        <div id="DexteritySecrecy">
+                            <button id="DexteritySecrecyBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Скрытность</p>
+                        </div>
+                    </div>
+
+
+
+                    <div id="characterStatIntelligence">
+                        <h2>Интеллект</h2>
+                        <div id="IntelligenceInputs">
+
+                            <div id="IntelligenceCircleMain">
+                                <div id="IntelligenceCircle">
+                                    <h2>+0</h2>
+                                </div>
+                                <p>Модификатор</p>
+                            </div>
+
+                            <div id="IntelligenceSquerMain">
+                                <div id="IntelligenceSquer">
+                                    <input type="text" maxlength="2" value="10">
+                                </div>
+                                <p>Значение</p>
+                            </div>
+                        </div>
+                        <div id="IntelligenceSavethrow">
+                            <button id="IntelligenceSavethrowBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Спасбросок</p>
+                        </div>
+
+                        <div id="IntelligencePerception">
+                            <button id="IntelligencePerceptionBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Анализ</p>
+                        </div>
+
+                        <div id="IntelligenceStory">
+                            <button id="IntelligenceStoryBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>История</p>
+                        </div>
+
+                        <div id="IntelligenceMagic">
+                            <button id="IntelligenceMagicBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Магия</p>
+                        </div>
+
+                        <div id="IntelligenceNature">
+                            <button id="IntelligenceNatureBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Природа</p>
+                        </div>
+
+                        <div id="IntelligenceReligion">
+                            <button id="IntelligenceReligionBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Религия</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="second">
+                    <div id="characterStatWisdom">
+                        <h2>Мудрость</h2>
+                        <div id="WisdomInputs">
+
+                            <div id="WisdomCircleMain">
+                                <div id="WisdomCircle">
+                                    <h2>+0</h2>
+                                </div>
+                                <p>Модификатор</p>
+                            </div>
+
+                            <div id="WisdomSquerMain">
+                                <div id="WisdomSquer">
+                                    <input type="text" maxlength="2" value="10">
+                                </div>
+                                <p>Значение</p>
+                            </div>
+                        </div>
+                        <div id="WisdomSavethrow">
+                            <button id="WisdomSavethrowBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Спасбросок</p>
+                        </div>
+
+                        <div id="WisdomPerception">
+                            <button id="WisdomPerceptionBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Восприятие</p>
+                        </div>
+
+                        <div id="WisdomSurvival">
+                            <button id="WisdomSurvivalBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Выживание</p>
+                        </div>
+
+                        <div id="WisdomMedicine">
+                            <button id="WisdomMedicineBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Медицина</p>
+                        </div>
+
+                        <div id="WisdomInsight">
+                            <button id="WisdomInsightBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Проницатель ность</p>
+                        </div>
+
+                        <div id="WisdomAnimal_care">
+                            <button id="WisdomAnimal_careBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Уход за животными</p>
+                        </div>
+                    </div>
+
+                    <div id="characterStatPhysique">
+                        <h2>Телосложений</h2>
+                        <div id="PhysiqueInputs">
+
+                            <div id="PhysiqueCircleMain">
+                                <div id="PhysiqueCircle">
+                                    <h2>+0</h2>
+                                </div>
+                                <p>Модификатор</p>
+                            </div>
+
+                            <div id="PhysiqueSquerMain">
+                                <div id="PhysiqueSquer">
+                                    <input type="text" maxlength="2" value="10">
+                                </div>
+                                <p>Значение</p>
+                            </div>
+                        </div>
+                        <div id="PhysiqueSavethrow">
+                            <button id="PhysiqueSavethrowBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Спасбросок</p>
+                        </div>
+                    </div>
+
+
+                    <div id="characterStatCharisma">
+                        <h2>Харизма</h2>
+                        <div id="CharismaInputs">
+
+                            <div id="CharismaCircleMain">
+                                <div id="CharismaCircle">
+                                    <h2>+0</h2>
+                                </div>
+                                <p>Модификатор</p>
+                            </div>
+
+                            <div id="CharismaSquerMain">
+                                <div id="CharismaSquer">
+                                    <input type="text" maxlength="2" value="10">
+                                </div>
+                                <p>Значение</p>
+                            </div>
+                        </div>
+                        <div id="CharismaSavethrow">
+                            <button id="CharismaSavethrowBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Спасбросок</p>
+                        </div>
+
+                        <div id="CharismaPerformance">
+                            <button id="CharismaPerformanceBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Выступление</p>
+                        </div>
+
+                        <div id="CharismaIntimidation">
+                            <button id="CharismaIntimidationBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Запугивание</p>
+                        </div>
+
+                        <div id="CharismaDeception">
+                            <button id="CharismaDeceptionBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Обман</p>
+                        </div>
+
+                        <div id="CharismaBelief">
+                            <button id="CharismaBeliefBtn"></button>
+                            <input type="text" placeholder="+0">
+                            <p>Убеждение</p>
+                        </div>
+                        <div class="">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+    </header>
+    <main>
+        <div class="map">
+            <img class="compass" src="icons8-compass-64.png" alt="">
+            <div id="player1"><p>f</p></div>
+            <div id="player2"><p>p</p></div>
+            <div id="player3"><p>h</p></div>
+            <div id="player4"><p>b</p></div>
+        </div>
+
+    </main>
+
+
+    <script src="map.js"></script>
+</body>
+</html>

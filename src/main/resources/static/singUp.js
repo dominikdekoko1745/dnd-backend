@@ -1,3 +1,11 @@
+
+const  API_URL = "http://26.69.22.193:8080";
+
+
+
+
+
+
 // боди ну вся страница
 let bod = document.body;
 
@@ -36,7 +44,7 @@ let newBox = document.getElementById("box")
 
 async function singUP(){
     try {
-        const response = await fetch("api/users/register",{
+        const response = await fetch(`${API_URL}/api/users/register`,{
             method: "POST",
             headers : {"Content-Type" : "application/json"
             },
@@ -46,10 +54,17 @@ async function singUP(){
             })
 
         })
+        console.log(response)
+        if (response.status === 500 && !response.ok){
+            throw new Error("Уже такой логин есть")
+            error1.style.display = "none"
+            error2.style.display = "none"
+            error1.textContent = "Уже имеется"
+            error1.style.display = "flex"
 
+        }
 
-
-        if (!response.ok){
+        else if (!response.ok){
             throw new Error("Ошибка бэка")
         }
         console.log("Регистрация успешна")
