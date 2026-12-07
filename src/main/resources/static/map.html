@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/html">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,15 +26,17 @@
                         <p>Результат: </p>
                          <button id="choiceDeis">Кубик?</button>
                         <div id="deisesPlace">
-                            <button>d4</button>
-                            <button>d6</button>
-                            <button>d8</button>
-                            <button>d10</button>
-                            <button>d12</button>
-                            <button>d20</button>
+                            <button id="d4BTN">d4</button>
+                            <button id="d6BTN">d6</button>
+                            <button id="d8BTN">d8</button>
+                            <button id="d10BTN">d10</button>
+                            <button id="d12BTN">d12</button>
+                            <button id="d20BTN">d20</button>
+                            <button id="d100BTN">d100</button>
                         </div>
+                        <input id="modif" type="text" placeholder="Модификатор">
                         <input class="kolvo" type="text" placeholder="Кол-во бросков">
-                        <button>Все!</button>
+                        <button id="deisesALL_btn">Все!</button>
 
                     </div>
                 </div>
@@ -57,13 +59,15 @@
             </div>
         </div>
 
+
+
         <div id="thirdTabMenuNotes" class="thirdTabMenuNotes">
             <div class="thirdTabMenuFirstNote_place">
             <div class="thirdTabMenuFirstNote_name">
                 <p>Заметка №1</p>
                 <div class="ya">
                 <input id="thirdTabMenuFirstNote_input">
-                <button>Все!</button>
+                <button id="thirdTabMenuFirstNote_btn">Все!</button>
                 </div>
             </div>
             <div class="firstNotesPlace_note" id="firstNotesPlace_note">
@@ -77,14 +81,74 @@
                     <p>Заметка №2</p>
                     <div class="ya">
                         <input id="thirdTabMenuSecondNote_input">
-                        <button>Все!</button>
+                        <button id="thirdTabMenuSecondNote_btn">Все!</button>
                     </div>
                 </div>
                 <div class="secondNotesPlace_note" id="secondNotesPlace_note">
 
                 </div>
             </div>
+
         </div>
+
+        <div id="third2TabMenuNotes" class="thirdTabMenuNotes">
+            <div class="thirdTabMenuFirstNote_place">
+                <div class="thirdTabMenuFirstNote_name">
+                    <p>Заметка №3</p>
+                    <div class="ya">
+                        <input id="thirdTabMenuThirdNote_input">
+                        <button id="thirdTabMenuThirdNote_btn">Все!</button>
+                    </div>
+                </div>
+                <div class="firstNotesPlace_note" id="thirdNotesPlace_note">
+
+                </div>
+            </div>
+
+
+            <div class="thirdTabMenuSecondNote_place">
+                <div class="thirdTabMenuSecondNote_name">
+                    <p>Заметка №4</p>
+                    <div class="ya">
+                        <input id="thirdTabMenuFourNote_input">
+                        <button id="thirdTabMenuFourNote_btn">Все!</button>
+                    </div>
+                </div>
+                <div class="secondNotesPlace_note" id="fourNotesPlace_note">
+
+                </div>
+            </div>
+        </div>
+
+        <div id="third3TabMenuNotes" class="thirdTabMenuNotes">
+            <div class="thirdTabMenuFirstNote_place">
+                <div class="thirdTabMenuFirstNote_name">
+                    <p>Заметка №5</p>
+                    <div class="ya">
+                        <input id="thirdTabMenuFiveNote_input">
+                        <button id="thirdTabMenuFiveNote_btn">Все!</button>
+                    </div>
+                </div>
+                <div class="firstNotesPlace_note" id="fiveNotesPlace_note">
+
+                </div>
+            </div>
+
+
+            <div class="thirdTabMenuSecondNote_place">
+                <div class="thirdTabMenuSecondNote_name">
+                    <p>Заметка №6</p>
+                    <div class="ya">
+                        <input id="thirdTabMenuSixNote_input">
+                        <button id="thirdTabMenuSixNote_btn">Все!</button>
+                    </div>
+                </div>
+                <div class="secondNotesPlace_note" id="sixNotesPlace_note">
+
+                </div>
+            </div>
+        </div>
+
 
 
 
@@ -378,16 +442,67 @@
                             <input type="text" placeholder="+0">
                             <p>Убеждение</p>
                         </div>
-                        <div class="initiativesPlace">
-                            <input type="text" placeholder="" id="initiativeInp">
-                            <h2>Инициатива</h2>
-                        </div>
+
+                    </div>
+                </div>
+                <div class="trird">
+                    <div class="initiativesPlace">
+                        <input type="text" placeholder="" id="initiativeInp">
+                        <p>Инициатива</p>
+                    </div>
+                    <div class="initiativesPlace">
+                        <input type="text" placeholder="" id="speedInp">
+                        <p>Скорость</p>
+                    </div>
+                    <div class="initiativesPlace">
+                        <input type="text" placeholder="" id="PvosprInp">
+                        <p>П. восприятие</p>
+                    </div>
+                    <div class="initiativesPlace">
+                        <input type="text" placeholder="" id="StateInp">
+                        <p>Состояние</p>
+                    </div>
+                </div>
+                <div class="four">
+                    <div class="miniFour">
+                        <input id="characteristic_inp" type="text">
+                        <p>Характеристика</p>
+                    </div>
+                    <div class="miniFour">
+                        <input type="text" id="characteristic_first">
+                        <p>Заклин. Мод.</p>
+                    </div >
+                    <div class="miniFour">
+                        <input type="text" id="characteristic_second">
+                        <p>Слож. Спасброска</p>
+                    </div>
+                    <div class="miniFour">
+                        <input type="text" id="characteristic_third">
+                        <p>Бонус атакизаклин.</p>
+                    </div>
+                </div>
+                <div class="five">
+                    <div class="miniFour">
+                        <input id="size_inp" type="text">
+                        <p>Размер</p>
+                    </div>
+                    <div class="miniFour">
+                        <input type="text" id="carrying_capacity_inp">
+                        <p>Грузоподъемность</p>
+                    </div >
+                    <div class="miniFour">
+                        <input type="text" id="Vjump_inp">
+                        <p>Прыжок В.</p>
+                    </div>
+                    <div class="miniFour">
+                        <input type="text" id="Djump_inp">
+                        <p>Прыжок Д.</p>
                     </div>
                 </div>
             </div>
-
-
         </div>
+
+
 
     </header>
     <main>

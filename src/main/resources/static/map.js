@@ -24,12 +24,129 @@ let firstTabMenuFirstPPlace = document.querySelector(".firstTabMenuFirstPPlace")
 
 let choiceDeis = document.getElementById("choiceDeis")
 let deisesPlace = document.getElementById("deisesPlace")
+let deisesALL_btn = document.getElementById("deisesALL_btn")
+let modif = document.getElementById("modif")
+let kolvo = document.querySelector(".kolvo")
 
+let third3TabMenuNotes = document.getElementById("third3TabMenuNotes")
+let third2TabMenuNotes = document.getElementById("third2TabMenuNotes")
 let thirdTabMenuNotes = document.getElementById("thirdTabMenuNotes")
 let noteBtnfirst = document.getElementById("noteBtnfirst")
+let noteBtnsecond = document.getElementById("noteBtnsecond")
+let noteBtnthird = document.getElementById("noteBtnthird")
 
 
-let user = 2
+let thirdTabMenuFirstNote_input = document.getElementById("thirdTabMenuFirstNote_input")
+let thirdTabMenuSecondNote_input = document.getElementById("thirdTabMenuSecondNote_input")
+let thirdTabMenuThirdNote_input = document.getElementById("thirdTabMenuThirdNote_input")
+let thirdTabMenuFourNote_input = document.getElementById("thirdTabMenuFourNote_input")
+let thirdTabMenuFiveNote_input = document.getElementById("thirdTabMenuFiveNote_input")
+let thirdTabMenuSixNote_input = document.getElementById("thirdTabMenuSixNote_input")
+
+
+
+let thirdTabMenuFirstNote_btn = document.getElementById("thirdTabMenuFirstNote_btn")
+let thirdTabMenuSecondNote_btn = document.getElementById("thirdTabMenuSecondNote_btn")
+let thirdTabMenuThirdNote_btn = document.getElementById("thirdTabMenuThirdNote_btn")
+let thirdTabMenuFourNote_btn = document.getElementById("thirdTabMenuFourNote_btn")
+let thirdTabMenuFiveNote_btn = document.getElementById("thirdTabMenuFiveNote_btn")
+let thirdTabMenuSixNote_btn = document.getElementById("thirdTabMenuSixNote_btn")
+
+let firstNotesPlace_note = document.getElementById("firstNotesPlace_note")
+let secondNotesPlace_note = document.getElementById("secondNotesPlace_note")
+let thirdNotesPlace_note = document.getElementById("thirdNotesPlace_note")
+let fourNotesPlace_note = document.getElementById("fourNotesPlace_note")
+let fiveNotesPlace_note = document.getElementById("fiveNotesPlace_note")
+let sixNotesPlace_note = document.getElementById("sixNotesPlace_note")
+
+let d4BTN = document.getElementById("d4BTN")
+let d6BTN = document.getElementById("d6BTN")
+let d8BTN = document.getElementById("d8BTN")
+let d10BTN = document.getElementById("d10BTN")
+let d12BTN = document.getElementById("d12BTN")
+let d20BTN = document.getElementById("d20BTN")
+let d100BTN = document.getElementById("d100BTN")
+
+
+let dicePeremenaya
+d4BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d4"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 4
+})
+d6BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d6"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 6
+})
+d8BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d8"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 8
+})
+d10BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d10"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 10
+})
+d12BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d12"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 12
+})
+d20BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d20"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 20
+})
+d100BTN.addEventListener("click", function (event) {
+    event.preventDefault()
+    choiceDeis.textContent = "d100"
+    deisesPlace.classList.remove("active")
+    dicePeremenaya = 100
+})
+
+let modifPeremanaya = 0
+modif.addEventListener("change", function (){
+    if (modif.value === "" ){
+        modif.value = 0
+    }
+    modifPeremanaya = modif.value
+})
+
+let kolvoPeremanaya = 1
+kolvo.addEventListener("change", function (){
+    if (kolvo.value < 1 ){
+        kolvo.value = 1
+    }else if (kolvo.value > 100) {
+        kolvo.value = 100
+    }
+    kolvoPeremanaya= kolvo.value
+})
+
+async function diceRoll (){
+    try {
+        const response = await fetch()
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+
+deisesALL_btn.addEventListener("click",function (event) {
+    event.preventDefault()
+
+})
+
+
+
+let user = 1
 
 if (user === 1) {
     thirdTab.style.backgroundColor = "red"
@@ -38,6 +155,8 @@ if (user === 1) {
     thirdTabMain.style.borderColor = "red"
     deisesPlace.style.borderColor = "red"
     thirdTabMenuNotes.style.borderColor = "red"
+    third2TabMenuNotes.style.borderColor = "red"
+    third3TabMenuNotes.style.borderColor = "red"
     firstTabMenu.style.borderColor = "red"
     firstTabMenuFirstPPlace.style.borderColor = "red"
     secondTab.style.backgroundColor = "red"
@@ -51,6 +170,8 @@ if (user === 1) {
     deisesPlace.style.borderColor = "green"
     firstTabMenu.style.borderColor = "green"
     thirdTabMenuNotes.style.borderColor = "green"
+    third2TabMenuNotes.style.borderColor = "green"
+    third3TabMenuNotes.style.borderColor = "green"
     firstTabMenuFirstPPlace.style.borderColor = "green"
     secondTab.style.backgroundColor = "green"
     secondTabMenu.style.borderColor = "green"
@@ -62,6 +183,8 @@ if (user === 1) {
     deisesPlace.style.borderColor = "yellow"
     firstTabMenu.style.borderColor = "yellow"
     thirdTabMenuNotes.style.borderColor = "yellow"
+    third2TabMenuNotes.style.borderColor = "yellow"
+    third3TabMenuNotes.style.borderColor = "yellow"
     firstTabMenuFirstPPlace.style.borderColor = "yellow"
     secondTab.style.backgroundColor = "yellow"
     secondTabMenu.style.borderColor = "yellow"
@@ -74,6 +197,8 @@ if (user === 1) {
     deisesPlace.style.borderColor = "blue"
     firstTabMenu.style.borderColor = "blue"
     thirdTabMenuNotes.style.borderColor = "blue"
+    third2TabMenuNotes.style.borderColor = "blue"
+    third3TabMenuNotes.style.borderColor = "blue"
     firstTabMenuFirstPPlace.style.borderColor = "blue"
     secondTab.style.backgroundColor = "blue"
     secondTabMenu.style.borderColor = "blue"
@@ -170,6 +295,9 @@ firstTab.addEventListener("click", function (event) {
         thirdTabMenu.classList.remove("active")
         thirdTabMain.classList.remove("active")
     deisesPlace.classList.remove("active")
+    thirdTabMenuNotes.classList.remove("active")
+    third2TabMenuNotes.classList.remove("active")
+    third3TabMenuNotes.classList.remove("active")
 })
 secondTab.addEventListener("click", function (event) {
     event.preventDefault()
@@ -180,7 +308,9 @@ secondTab.addEventListener("click", function (event) {
         thirdTabMenu.classList.remove("active")
         thirdTabMain.classList.remove("active")
     firstTabMenuFirstPPlace.classList.remove("active")
-
+    thirdTabMenuNotes.classList.remove("active")
+    third2TabMenuNotes.classList.remove("active")
+    third3TabMenuNotes.classList.remove("active")
 })
 
 thirdTab.addEventListener("click", function (event) {
@@ -205,12 +335,12 @@ firstTabMenuFirstP.addEventListener("click", function (event) {
 
 firstTabMenuSecondP.addEventListener("click", function (event) {
     event.preventDefault()
-
+    firstTabMenuFirstPPlace.classList.remove("active")
 
 })
 firstTabMenuThirdP.addEventListener("click", function (event) {
     event.preventDefault()
-
+    firstTabMenuFirstPPlace.classList.remove("active")
 })
 
 
@@ -220,7 +350,105 @@ choiceDeis.addEventListener("click",function (event){
     deisesPlace.classList.toggle("active")
 })
 
+
+
+// кнокпикккк для вызова заметок
 noteBtnfirst.addEventListener("click", function (event){
     event.preventDefault()
     thirdTabMenuNotes.classList.toggle("active")
+    third2TabMenuNotes.classList.remove("active")
+    third3TabMenuNotes.classList.remove("active")
+})
+
+
+noteBtnsecond.addEventListener("click", function (event) {
+    event.preventDefault()
+    third2TabMenuNotes.classList.toggle("active")
+    thirdTabMenuNotes.classList.remove("active")
+    third3TabMenuNotes.classList.remove("active")
+})
+
+
+
+
+noteBtnthird.addEventListener("click", function (event) {
+    event.preventDefault()
+    third3TabMenuNotes.classList.toggle("active")
+    third2TabMenuNotes.classList.remove("active")
+    thirdTabMenuNotes.classList.remove("active")
+})
+
+
+// ЗАметкиииииииииииииииииииииииииии
+thirdTabMenuFirstNote_btn.addEventListener("click" ,function(event){
+    event.preventDefault()
+    let new_p = document.createElement("p")
+    new_p.textContent = thirdTabMenuFirstNote_input.value
+    firstNotesPlace_note.appendChild(new_p)
+    thirdTabMenuFirstNote_input.value = ""
+    new_p.addEventListener("dblclick", function (event) {
+        event.preventDefault()
+        new_p.remove()
+    })
+})
+
+thirdTabMenuSecondNote_btn.addEventListener("click" ,function(event){
+    event.preventDefault()
+    let new_p = document.createElement("p")
+    new_p.textContent = thirdTabMenuSecondNote_input.value
+    secondNotesPlace_note.appendChild(new_p)
+    thirdTabMenuSecondNote_input.value = ""
+    new_p.addEventListener("dblclick", function (event) {
+        event.preventDefault()
+        new_p.remove()
+    })
+})
+
+thirdTabMenuThirdNote_btn.addEventListener("click", function (event) {
+    event.preventDefault()
+    let new_p = document.createElement("p")
+    new_p.textContent = thirdTabMenuThirdNote_input.value
+    thirdNotesPlace_note.appendChild(new_p)
+    thirdTabMenuThirdNote_input.value = ""
+    new_p.addEventListener("dblclick", function (event) {
+        event.preventDefault()
+        new_p.remove()
+    })
+})
+
+thirdTabMenuFourNote_btn.addEventListener("click", function (event) {
+    event.preventDefault()
+    let new_p = document.createElement("p")
+    new_p.textContent = thirdTabMenuFourNote_input.value
+    fourNotesPlace_note.appendChild(new_p)
+    thirdTabMenuFourNote_input.value = ""
+    new_p.addEventListener("dblclick", function (event) {
+        event.preventDefault()
+        new_p.remove()
+    })
+})
+
+
+thirdTabMenuFiveNote_btn.addEventListener("click", function (event) {
+    event.preventDefault()
+    let new_p = document.createElement("p")
+    new_p.textContent = thirdTabMenuFiveNote_input.value
+    fiveNotesPlace_note.appendChild(new_p)
+    thirdTabMenuFiveNote_input.value = ""
+    new_p.addEventListener("dblclick", function (event) {
+        event.preventDefault()
+        new_p.remove()
+    })
+})
+
+thirdTabMenuSixNote_btn.addEventListener("click", function (event) {
+    event.preventDefault()
+    let new_p = document.createElement("p")
+    new_p.textContent = thirdTabMenuSixNote_input.value
+    sixNotesPlace_note.appendChild(new_p)
+    thirdTabMenuSixNote_input.value = ""
+    new_p.addEventListener("dblclick", function (event) {
+        event.preventDefault()
+        new_p.remove()
+    })
 })
