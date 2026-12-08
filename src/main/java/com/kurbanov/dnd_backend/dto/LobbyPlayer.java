@@ -1,10 +1,10 @@
 package com.kurbanov.dnd_backend.dto;
 
 public class LobbyPlayer {
-    private Long userId;
     private String username;
-    private Long heroId;
     private String heroName;
+    private Long userId;
+    private Long heroId;
 
     public LobbyPlayer() {}
 

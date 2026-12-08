@@ -6,7 +6,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 public class Lobby {
     private List<LobbyPlayer> players = new CopyOnWriteArrayList<>();
     private String roomCode;
-    private LobbyPlayer dmName;
+    private LobbyPlayer dm;
 
     public Lobby() {}
 
@@ -26,11 +26,11 @@ public class Lobby {
         this.roomCode = roomCode;
     }
 
-    public LobbyPlayer getDmName() {
-        return dmName;
+    public LobbyPlayer getDm() {
+        return dm;
     }
 
-    public void setDmName(LobbyPlayer dmName) {
-        this.dmName = dmName;
+    public void setDm(LobbyPlayer dm) {
+        this.dm = dm;
     }
 }
