@@ -1,3 +1,28 @@
+const roomCode = "ABC123"
+
+const client = new StompJs.Client({
+    brokerURL: "ws://26.69.22.193:8080/ws",
+
+    onConnect: () => {
+        console.log("Подключение!")
+
+        client.subscribe(`/topic/lobby/${roomCode}/result`, (message) => {
+            const result = JSON.parse(message.body)
+            console.log(result)
+            DeisResultPlace.textContent = "Результат: "+ result.total
+            DeisFormul.textContent  = "Формула:" + result.formula
+        })
+        client.subscribe(``, (message) => {
+
+        })
+    }
+    })
+
+client.activate();
+
+
+
+
 let player1 = document.getElementById("player1")
 let map = document.querySelector(".map")
 let player2 = document.getElementById("player2")
@@ -27,6 +52,8 @@ let deisesPlace = document.getElementById("deisesPlace")
 let deisesALL_btn = document.getElementById("deisesALL_btn")
 let modif = document.getElementById("modif")
 let kolvo = document.querySelector(".kolvo")
+let DeisResultPlace = document.getElementById("DeisResultPlace")
+let DeisFormul = document.getElementById("DeisFormul")
 
 let third3TabMenuNotes = document.getElementById("third3TabMenuNotes")
 let third2TabMenuNotes = document.getElementById("third2TabMenuNotes")
@@ -69,6 +96,7 @@ let d100BTN = document.getElementById("d100BTN")
 
 
 let dicePeremenaya
+console.log(dicePeremenaya)
 d4BTN.addEventListener("click", function (event) {
     event.preventDefault()
     choiceDeis.textContent = "d4"
@@ -130,23 +158,35 @@ kolvo.addEventListener("change", function (){
     kolvoPeremanaya= kolvo.value
 })
 
-async function diceRoll (){
-    try {
-        const response = await fetch()
-    } catch (error) {
-        console.log(error)
+
+
+deisesALL_btn.addEventListener("click", function (event) {
+    event.preventDefault();
+
+    if (!client.connected) {
+        console.log("Нет подключения к серверу!");
+        return;
     }
-}
+
+    if (dicePeremenaya === undefined) {
+        console.log("Выбери кубик!");
+        return;
+    }
+
+    client.publish({
+        destination: `/app/lobby/${roomCode}/roll`,
+        body: JSON.stringify({
+            senderName: "Kuba",
+            count: Number(kolvoPeremanaya),
+            sides: Number(dicePeremenaya),
+            modifier: Number(modifPeremanaya)
+        })
+    });
+
+});
 
 
-deisesALL_btn.addEventListener("click",function (event) {
-    event.preventDefault()
 
-})
-
-
-
-let user = 1
 
 if (user === 1) {
     thirdTab.style.backgroundColor = "red"
