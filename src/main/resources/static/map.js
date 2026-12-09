@@ -13,13 +13,36 @@ const client = new StompJs.Client({
             DeisFormul.textContent  = "Формула:" + result.formula
         })
         client.subscribe(``, (message) => {
+            const users = JSON.parse(message.body)
+            console.log(users)
 
+        })
+        client.subscribe(`/topic/lobby/${roomCode}/chat`, (message) => {
+            const result = JSON.parse(message.body)
+            let chatAnother = document.createElement("p")
+            chatAnother.textContent = result.sender + ": " + result.text
+            notesPlace1.appendChild(chatAnother)
+            if (user === 1) {
+                chatAnother.style.color = "red"
+            } else if (user === 2) {
+                chatAnother.style.color = "green"
+            } else if (user === 3) {
+                chatAnother.style.color = "yellow"
+            } else if (user === 4) {
+                chatAnother.style.color = "blue"
+            }
         })
     }
     })
 
 client.activate();
 
+// client.publish({
+//     destination: ``,
+//     body : JSON.stringify({
+//
+//     })
+// })
 
 
 
@@ -40,6 +63,12 @@ let secondTabMain = document.getElementById("secondTabMain")
 let thirdTab =  document.getElementById("thirdTab")
 let thirdTabMenu = document.getElementById("thirdTabMenu")
 let thirdTabMain = document.getElementById("thirdTabMain")
+
+let fourTab =  document.getElementById("fourTab")
+let fourTabMenu = document.getElementById("fourTabMenu")
+let fourTabMain = document.getElementById("fourTabMain")
+let notesPlace1 = document.querySelector(".notesPlace1")
+let four_chatINP = document.getElementById("four_chatINP")
 
 let firstTabMenuFirstP = document.getElementById("firstTabMenuFirstP")
 let firstTabMenuSecondP = document.getElementById("firstTabMenuSecondP")
@@ -182,13 +211,30 @@ deisesALL_btn.addEventListener("click", function (event) {
             modifier: Number(modifPeremanaya)
         })
     });
-
-});
-
+})
 
 
+four_chatINP.addEventListener("keydown", function (event) {
+    if (event.key === "Enter" && four_chatINP.value !== ""){
+        client.publish({
+            destination: `/app/lobby/${roomCode}/chat`,
+            body: JSON.stringify({
+                sender: "Kuba",
+                text: four_chatINP.value
+            })
+        })
+        four_chatINP.value = ""
+    }
 
+})
+
+
+
+const user = 2
 if (user === 1) {
+
+    fourTabMenu.style.borderColor = "red"
+    fourTab.style.backgroundColor = "red"
     thirdTab.style.backgroundColor = "red"
     thirdTabMenu.style.borderColor = "red"
     firstTab.style.backgroundColor = "red"
@@ -201,8 +247,9 @@ if (user === 1) {
     firstTabMenuFirstPPlace.style.borderColor = "red"
     secondTab.style.backgroundColor = "red"
     secondTabMenu.style.borderColor = "red"
-
 } else if (user === 2){
+    fourTabMenu.style.borderColor = "green"
+    fourTab.style.backgroundColor = "green"
     thirdTab.style.backgroundColor = "green"
     thirdTabMenu.style.borderColor = "green"
     firstTab.style.backgroundColor = "green"
@@ -216,6 +263,8 @@ if (user === 1) {
     secondTab.style.backgroundColor = "green"
     secondTabMenu.style.borderColor = "green"
 } else if (user === 3 ){
+    fourTabMenu.style.borderColor = "yellow"
+    fourTab.style.backgroundColor = "yellow"
     thirdTab.style.backgroundColor = "yellow"
     thirdTabMenu.style.borderColor = "yellow"
     firstTab.style.backgroundColor = "yellow"
@@ -228,8 +277,9 @@ if (user === 1) {
     firstTabMenuFirstPPlace.style.borderColor = "yellow"
     secondTab.style.backgroundColor = "yellow"
     secondTabMenu.style.borderColor = "yellow"
-
 } else if (user === 4 ) {
+    fourTabMenu.style.borderColor = "blue"
+    fourTab.style.backgroundColor = "blue"
     thirdTab.style.backgroundColor = "blue"
     thirdTabMenu.style.borderColor = "blue"
     firstTab.style.backgroundColor = "blue"
@@ -328,6 +378,8 @@ if (user === 1) {
 
 firstTab.addEventListener("click", function (event) {
     event.preventDefault()
+    fourTabMain.classList.remove("active")
+    fourTabMenu.classList.remove("active")
     firstTabMenu.classList.toggle("active")
     firstTabMain.classList.toggle("active")
         secondTabMenu.classList.remove("active")
@@ -341,6 +393,8 @@ firstTab.addEventListener("click", function (event) {
 })
 secondTab.addEventListener("click", function (event) {
     event.preventDefault()
+    fourTabMain.classList.remove("active")
+    fourTabMenu.classList.remove("active")
     secondTabMenu.classList.toggle("active")
     secondTabMain.classList.toggle("active")
         firstTabMenu.classList.remove("active")
@@ -357,6 +411,8 @@ thirdTab.addEventListener("click", function (event) {
     event.preventDefault()
     thirdTabMenu.classList.toggle("active")
     thirdTabMain.classList.toggle("active")
+    fourTabMain.classList.remove("active")
+    fourTabMenu.classList.remove("active")
         firstTabMenu.classList.remove("active")
         firstTabMain.classList.remove("active")
         secondTabMenu.classList.remove("active")
@@ -365,6 +421,19 @@ thirdTab.addEventListener("click", function (event) {
     deisesPlace.classList.remove("active")
 })
 
+fourTab.addEventListener("click", function (event) {
+    event.preventDefault()
+    fourTabMain.classList.toggle("active")
+    fourTabMenu.classList.toggle("active")
+    thirdTabMenu.classList.remove("active")
+    thirdTabMain.classList.remove("active")
+    firstTabMenu.classList.remove("active")
+    firstTabMain.classList.remove("active")
+    secondTabMenu.classList.remove("active")
+    secondTabMain.classList.remove("active")
+    firstTabMenuFirstPPlace.classList.remove("active")
+    deisesPlace.classList.remove("active")
+})
 
 
 
