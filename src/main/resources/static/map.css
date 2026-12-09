@@ -9,6 +9,7 @@ body {
     justify-content: center;
     width: 98vw;
     height: 98vh;
+
 }
 
 
@@ -1295,4 +1296,61 @@ body {
     border-style: solid;
     border-left: 0;
     border-right: 0;
+}
+
+
+
+#fourTab {
+    border-style: solid;
+    border-radius: 0 0 220% 200%;
+}
+#fourTabMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(-430px);
+    transition: 2s;
+}
+.container {
+    position: absolute;
+    right: 100px;
+    top: 20px;
+
+}
+.fourTabImg {
+    width: 50px;
+}
+#fourTabMenu {
+    visibility: hidden;
+    border-style: solid;
+
+}
+
+
+#fourTabMain.active {
+    transform: translateX(0);
+    transition: 2s;
+}
+#fourTabMenu.active {
+    visibility: visible;
+    opacity: initial;
+    transition: 2s;
+
+}
+
+.notesPlace1 {
+    height: 400px;
+    width: 360px;
+    background: darkgray;
+    display: flex;
+    flex-direction: column;
+    text-wrap: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.notesPlace1 p{
+    margin: 0;
+}
+#four_chatINP {
+    width: 98%;
 }

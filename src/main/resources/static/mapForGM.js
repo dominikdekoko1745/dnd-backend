@@ -124,22 +124,3 @@ firstTab.addEventListener("click", function (event) {
 
 
 
-firstTabMenuFirstP.addEventListener("click", function (event) {
-    event.preventDefault()
-    firstTabMenuFirstPPlace.classList.toggle("active")
-})
-
-firstTabMenuSecondP.addEventListener("click", function (event) {
-    event.preventDefault()
-    if (firstTabMenuFirstPPlace.classList.contains("active")) {
-        firstTabMenuFirstPPlace.classList.toggle("active")
-    } else {
-
-}
-})
-firstTabMenuThirdP.addEventListener("click", function (event) {
-    event.preventDefault()
-
-})
-
-

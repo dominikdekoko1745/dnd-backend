@@ -1,6 +1,7 @@
 // профиль пользовател 
 let Header = document.getElementById("headerA")
 
+
 // кнопка для фона
 let darkBtn = document.getElementById("dark")
 
@@ -274,3 +275,6 @@ exitBtn.addEventListener("click", function (){
     window.location = "login.html"
     localStorage.removeItem("token")
 })
+
+
+localStorage.setItem("log" , mainNickname.textContent)
