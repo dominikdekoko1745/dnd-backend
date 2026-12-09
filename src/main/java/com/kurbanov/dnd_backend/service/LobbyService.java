@@ -1,4 +1,4 @@
-package com.kurbanov.dnd_backend.service;
+/*package com.kurbanov.dnd_backend.service;
 
 import com.kurbanov.dnd_backend.dto.Lobby;
 import com.kurbanov.dnd_backend.dto.LobbyPlayer;
@@ -25,7 +25,7 @@ public class LobbyService {
         return lobby;
     }
 
-    public Lobby joinLobby(String roomCode, LobbyPlayer player) {
+        public Lobby joinLobby(String roomCode, LobbyPlayer player) {
         if (lobbies.get(roomCode.toUpperCase()) == null) {
             throw new RuntimeException("Комнаты по такому коду не существует");
         } else if (lobbies.containsKey(roomCode)){
@@ -33,4 +33,4 @@ public class LobbyService {
         }
     }
 }
-
+*/
