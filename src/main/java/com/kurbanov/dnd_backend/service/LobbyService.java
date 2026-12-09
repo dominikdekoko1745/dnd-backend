@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 package com.kurbanov.dnd_backend.service;
+=======
+/*package com.kurbanov.dnd_backend.service;
+>>>>>>> 9c7ca0e854550a594937b9d9c49367680b8c4c3e
 
 import com.kurbanov.dnd_backend.dto.Lobby;
 import com.kurbanov.dnd_backend.dto.LobbyPlayer;
@@ -25,7 +29,11 @@ public class LobbyService {
         return lobby;
     }
 
+<<<<<<< HEAD
     public Lobby joinLobby(String roomCode, LobbyPlayer player) {
+=======
+        public Lobby joinLobby(String roomCode, LobbyPlayer player) {
+>>>>>>> 9c7ca0e854550a594937b9d9c49367680b8c4c3e
         if (lobbies.get(roomCode.toUpperCase()) == null) {
             throw new RuntimeException("Комнаты по такому коду не существует");
         } else if (lobbies.containsKey(roomCode)){
@@ -33,4 +41,8 @@ public class LobbyService {
         }
     }
 }
+<<<<<<< HEAD
 
+=======
+*/
+>>>>>>> 9c7ca0e854550a594937b9d9c49367680b8c4c3e
