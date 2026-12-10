@@ -32,4 +32,9 @@ build/
 ### VS Code ###
 .vscode/
 
+### kuba ###
 node_modules/
+dist/
+.env
+.env.local
+
